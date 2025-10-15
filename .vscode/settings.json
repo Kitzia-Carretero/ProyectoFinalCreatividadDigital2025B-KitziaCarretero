@@ -1,0 +1,6 @@
+{
+    "python.analysis.extraPaths": [
+        "./diccionario-generador/names.py",
+        "./diccionario-generador/last_name.py"
+    ]
+}
