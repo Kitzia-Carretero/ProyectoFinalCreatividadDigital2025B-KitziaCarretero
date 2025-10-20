@@ -1,1 +1,4 @@
-print("Mi primer commit, estas cordialmente invitado a revisarlo")
+print("This is a message from MyFirstCommit !!")
+
+print("This is a message from MySecondCommit !!")
+
